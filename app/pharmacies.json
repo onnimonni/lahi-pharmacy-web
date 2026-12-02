@@ -1,0 +1,1194 @@
+[
+  {
+    "id": 63162,
+    "name": "Ahjon sivuapteekki",
+    "address": "Kerananpolku 1",
+    "city": "Kerava",
+    "lat": 60.404068,
+    "lon": 25.140682
+  },
+  {
+    "id": 63163,
+    "name": "Apteekki Kampinkeskus",
+    "address": "Urho Kekkosen katu 1",
+    "city": "Helsinki",
+    "lat": 60.168697,
+    "lon": 24.932232
+  },
+  {
+    "id": 63164,
+    "name": "Apteekki 51",
+    "address": "Firdonkatu 2 B 1050",
+    "city": "Helsinki",
+    "lat": 60.198544,
+    "lon": 24.931095
+  },
+  {
+    "id": 63165,
+    "name": "Apteekki Bulevardia",
+    "address": "Bulevardi 13",
+    "city": "Helsinki",
+    "lat": 60.164425,
+    "lon": 24.93652
+  },
+  {
+    "id": 63166,
+    "name": "Apteekki Easton",
+    "address": "Kauppakartanonkatu 3",
+    "city": "Helsinki",
+    "lat": 60.209896,
+    "lon": 25.086063
+  },
+  {
+    "id": 63167,
+    "name": "Steissin Apteekki",
+    "address": "Elielinaukio 3",
+    "city": "Helsinki",
+    "lat": 60.1712,
+    "lon": 24.941828
+  },
+  {
+    "id": 63168,
+    "name": "Kaaren apteekki",
+    "address": "Kantelettarentie 1",
+    "city": "Helsinki",
+    "lat": 60.23677,
+    "lon": 24.88889
+  },
+  {
+    "id": 63169,
+    "name": "Apteekki Punavuori",
+    "address": "Fredrikinkatu 23",
+    "city": "Helsinki",
+    "lat": 60.16215,
+    "lon": 24.94052
+  },
+  {
+    "id": 63170,
+    "name": "Apteekki Töölö",
+    "address": "Kampinkuja 2",
+    "city": "Helsinki",
+    "lat": 60.168133,
+    "lon": 24.93061
+  },
+  {
+    "id": 63171,
+    "name": "Arabianrannan apteekki",
+    "address": "Hämeentie 111",
+    "city": "Helsinki",
+    "lat": 60.203,
+    "lon": 24.967787
+  },
+  {
+    "id": 63173,
+    "name": "Carelia apteekki",
+    "address": "Runeberginkatu 46",
+    "city": "Helsinki",
+    "lat": 60.179585,
+    "lon": 24.92311
+  },
+  {
+    "id": 63174,
+    "name": "Espoon I Tapiolan apteekki",
+    "address": "Länsituuli 5",
+    "city": "Espoo",
+    "lat": 60.175583,
+    "lon": 24.803713
+  },
+  {
+    "id": 63175,
+    "name": "Espoon Keskustan apteekki",
+    "address": "Teirinsyrjä 2b",
+    "city": "Espoo",
+    "lat": 60.209713,
+    "lon": 24.637375
+  },
+  {
+    "id": 63176,
+    "name": "Hakunilan apteekki",
+    "address": "Laukkarinne 6",
+    "city": "Vantaa",
+    "lat": 60.27847,
+    "lon": 25.104013
+  },
+  {
+    "id": 63177,
+    "name": "Helsingin 12. VuoApteekki",
+    "address": "Mustalahdentie 4",
+    "city": "Helsinki",
+    "lat": 60.22132,
+    "lon": 25.140444
+  },
+  {
+    "id": 63179,
+    "name": "Helsingin XIX Kampin apteekki",
+    "address": "Salomonkatu 19",
+    "city": "Helsinki",
+    "lat": 60.16842,
+    "lon": 24.928267
+  },
+  {
+    "id": 63180,
+    "name": "Etelä-Haagan apteekki",
+    "address": "Oskelantie 1",
+    "city": "Helsinki",
+    "lat": 60.21656,
+    "lon": 24.900227
+  },
+  {
+    "id": 63181,
+    "name": "Helsingin 47. Pihlajamäen apteekki",
+    "address": "Meripihkatie 3",
+    "city": "Helsinki",
+    "lat": 60.234444,
+    "lon": 25.01105
+  },
+  {
+    "id": 63183,
+    "name": "Hertsin Apteekki",
+    "address": "Insinöörinkatu 2",
+    "city": "Helsinki",
+    "lat": 60.19425,
+    "lon": 25.034246
+  },
+  {
+    "id": 63184,
+    "name": "Herttoniemen apteekki",
+    "address": "Hiihtomäentie 14",
+    "city": "Helsinki",
+    "lat": 60.195232,
+    "lon": 25.030327
+  },
+  {
+    "id": 63186,
+    "name": "Itäkeskuksen apteekki",
+    "address": "Itäkatu 1-7",
+    "city": "Helsinki",
+    "lat": 60.212627,
+    "lon": 25.0854
+  },
+  {
+    "id": 63187,
+    "name": "Kaivopuiston apteekki",
+    "address": "Korkeavuorenkatu 2a",
+    "city": "Helsinki",
+    "lat": 60.159782,
+    "lon": 24.946453
+  },
+  {
+    "id": 63188,
+    "name": "Kalajärven sivuapteekki",
+    "address": "Ruskaniitty 4",
+    "city": "Espoo",
+    "lat": 60.306072,
+    "lon": 24.739183
+  },
+  {
+    "id": 63189,
+    "name": "Kaaren Uusi Apteekki",
+    "address": "Kantelettarentie 1",
+    "city": "Helsinki",
+    "lat": 60.23677,
+    "lon": 24.88889
+  },
+  {
+    "id": 63190,
+    "name": "Kauklahden sivuapteekki",
+    "address": "Kauppamäki 3",
+    "city": "Espoo",
+    "lat": 60.19244,
+    "lon": 24.602392
+  },
+  {
+    "id": 63191,
+    "name": "Kauniaisten Apteekki - Grankulla Apotek",
+    "address": "Kauniaistentie 7",
+    "city": "Kauniainen",
+    "lat": 60.210323,
+    "lon": 24.72892
+  },
+  {
+    "id": 63192,
+    "name": "Keravan I apteekki",
+    "address": "Kauppakaari 2",
+    "city": "Kerava",
+    "lat": 60.401894,
+    "lon": 25.103682
+  },
+  {
+    "id": 63193,
+    "name": "Keravan Keskusapteekki",
+    "address": "Nikonkatu 1",
+    "city": "Kerava",
+    "lat": 60.400215,
+    "lon": 25.10122
+  },
+  {
+    "id": 63195,
+    "name": "Klaukkalan apteekki",
+    "address": "Klaukkalantie 55",
+    "city": "Nurmijärvi",
+    "lat": 60.377743,
+    "lon": 24.757801
+  },
+  {
+    "id": 63196,
+    "name": "Kluuvin apteekki",
+    "address": "Keskuskatu 7",
+    "city": "Helsinki",
+    "lat": 60.1696,
+    "lon": 24.943768
+  },
+  {
+    "id": 63198,
+    "name": "Kontulankaaren apteekki",
+    "address": "Kontulankaari 1 A",
+    "city": "Helsinki",
+    "lat": 60.240063,
+    "lon": 25.075235
+  },
+  {
+    "id": 63199,
+    "name": "Helsingin 5. Kruununhaan apteekki",
+    "address": "Liisankatu 21",
+    "city": "Helsinki",
+    "lat": 60.174297,
+    "lon": 24.953335
+  },
+  {
+    "id": 63200,
+    "name": "Käpylän apteekki",
+    "address": "Käpyläntie 8",
+    "city": "Helsinki",
+    "lat": 60.216045,
+    "lon": 24.958206
+  },
+  {
+    "id": 63201,
+    "name": "Lassilan apteekki",
+    "address": "Kaupintie 10",
+    "city": "Helsinki",
+    "lat": 60.231083,
+    "lon": 24.882664
+  },
+  {
+    "id": 63202,
+    "name": "Espoon Apteekki Elixir Leppävaara",
+    "address": "Hevosenkenkä 3",
+    "city": "Espoo",
+    "lat": 60.21811,
+    "lon": 24.814337
+  },
+  {
+    "id": 63203,
+    "name": "Länsimäen sivuapteekki",
+    "address": "Kilpakuja 1",
+    "city": "Vantaa",
+    "lat": 60.242634,
+    "lon": 25.111685
+  },
+  {
+    "id": 63206,
+    "name": "Espoon Ison Omenan apteekki",
+    "address": "Piispansilta 11",
+    "city": "Espoo",
+    "lat": 60.16153,
+    "lon": 24.737713
+  },
+  {
+    "id": 63207,
+    "name": "Maunulan apteekki",
+    "address": "Pakilantie 10",
+    "city": "Helsinki",
+    "lat": 60.231953,
+    "lon": 24.932636
+  },
+  {
+    "id": 63208,
+    "name": "Mellunmäen Uusi apteekki",
+    "address": "Pallaksentie 2",
+    "city": "Helsinki",
+    "lat": 60.238213,
+    "lon": 25.110243
+  },
+  {
+    "id": 63209,
+    "name": "Merihaan sivuapteekki",
+    "address": "Haapaniemenkatu 14",
+    "city": "Helsinki",
+    "lat": 60.179646,
+    "lon": 24.961351
+  },
+  {
+    "id": 63210,
+    "name": "Munkkiniemen apteekki",
+    "address": "Professorintie 2",
+    "city": "Helsinki",
+    "lat": 60.200577,
+    "lon": 24.876312
+  },
+  {
+    "id": 63211,
+    "name": "Munkkivuoren Apteekki",
+    "address": "Raumantie 1 A",
+    "city": "Helsinki",
+    "lat": 60.2057,
+    "lon": 24.878687
+  },
+  {
+    "id": 63212,
+    "name": "Myllypuron apteekki",
+    "address": "Kiviparintie 2",
+    "city": "Helsinki",
+    "lat": 60.224396,
+    "lon": 25.072561
+  },
+  {
+    "id": 63213,
+    "name": "Myyrmannin apteekki",
+    "address": "Iskoskuja 3 A 37",
+    "city": "Vantaa",
+    "lat": 60.259476,
+    "lon": 24.85301
+  },
+  {
+    "id": 63214,
+    "name": "Olarin Apteekki",
+    "address": "Kuunkierros 1",
+    "city": "Espoo",
+    "lat": 60.172478,
+    "lon": 24.727207
+  },
+  {
+    "id": 63215,
+    "name": "Apteekki 360 Ympyrätalo",
+    "address": "Siltasaarenkatu 18",
+    "city": "Helsinki",
+    "lat": 60.180504,
+    "lon": 24.94927
+  },
+  {
+    "id": 63216,
+    "name": "Otaniemen sivuapteekki",
+    "address": "Otaniementie 12",
+    "city": "Espoo",
+    "lat": 60.18512,
+    "lon": 24.824808
+  },
+  {
+    "id": 63217,
+    "name": "Oulunkylän Apteekki",
+    "address": "Kylänvanhimmantie 29",
+    "city": "Helsinki",
+    "lat": 60.22862,
+    "lon": 24.962173
+  },
+  {
+    "id": 63218,
+    "name": "Pikku Huopalahden sivuapteekki",
+    "address": "Korppaanmäentie 4",
+    "city": "Helsinki",
+    "lat": 60.20315,
+    "lon": 24.897438
+  },
+  {
+    "id": 63219,
+    "name": "Pitäjänmäen apteekki",
+    "address": "Ajomiehentie 1",
+    "city": "Helsinki",
+    "lat": 60.239166,
+    "lon": 24.849571
+  },
+  {
+    "id": 63220,
+    "name": "Pukinmäen apteekki",
+    "address": "Eskolankaari 2",
+    "city": "Helsinki",
+    "lat": 60.242447,
+    "lon": 24.99537
+  },
+  {
+    "id": 63221,
+    "name": "Pähkinärinteen Apteekki",
+    "address": "Lammaslammentie 9",
+    "city": "Vantaa",
+    "lat": 60.26214,
+    "lon": 24.804422
+  },
+  {
+    "id": 63222,
+    "name": "Riihikallion sivuapteekki",
+    "address": "Haukantie 2",
+    "city": "Tuusula",
+    "lat": 60.374355,
+    "lon": 25.018015
+  },
+  {
+    "id": 63223,
+    "name": "Runebergin apteekki",
+    "address": "Runeberginkatu 32",
+    "city": "Helsinki",
+    "lat": 60.17616,
+    "lon": 24.92174
+  },
+  {
+    "id": 63225,
+    "name": "Vallilan Uusi Apteekki",
+    "address": "Bruno Granholmin kuja 2",
+    "city": "Helsinki",
+    "lat": 60.193336,
+    "lon": 24.946413
+  },
+  {
+    "id": 63227,
+    "name": "Siltamäen apteekki",
+    "address": "Jousimiehentie 3",
+    "city": "Helsinki",
+    "lat": 60.274685,
+    "lon": 24.989744
+  },
+  {
+    "id": 63228,
+    "name": "Simonkylän Apteekki",
+    "address": "Leinikkitie 22",
+    "city": "Vantaa",
+    "lat": 60.31013,
+    "lon": 25.030907
+  },
+  {
+    "id": 63229,
+    "name": "Lasihytin apteekki",
+    "address": "Lasihytti 2",
+    "city": "Espoo",
+    "lat": 60.18567,
+    "lon": 24.596012
+  },
+  {
+    "id": 63230,
+    "name": "Tapiolan Aino apteekki",
+    "address": "Länsituuli 12",
+    "city": "Espoo",
+    "lat": 60.17614,
+    "lon": 24.804722
+  },
+  {
+    "id": 63231,
+    "name": "Tapuli apteekki",
+    "address": "Ajurinaukio 5",
+    "city": "Helsinki",
+    "lat": 60.274433,
+    "lon": 25.03401
+  },
+  {
+    "id": 63232,
+    "name": "Tikkurilan Uusi apteekki",
+    "address": "Talvikkitie 37",
+    "city": "Vantaa",
+    "lat": 60.293312,
+    "lon": 25.032913
+  },
+  {
+    "id": 63233,
+    "name": "Tikkurilan Ykkösapteekki",
+    "address": "Kielotie 11",
+    "city": "Vantaa",
+    "lat": 60.29277,
+    "lon": 25.038103
+  },
+  {
+    "id": 63234,
+    "name": "Tuusulan I apteekki",
+    "address": "Autoasemankatu 4",
+    "city": "Tuusula",
+    "lat": 60.402332,
+    "lon": 25.026482
+  },
+  {
+    "id": 63235,
+    "name": "Apteekki Primavera",
+    "address": "Vanhanlinnantie 1",
+    "city": "Helsinki",
+    "lat": 60.21366,
+    "lon": 25.087866
+  },
+  {
+    "id": 63236,
+    "name": "Korson apteekki",
+    "address": "Metsolantie 1",
+    "city": "Vantaa",
+    "lat": 60.350574,
+    "lon": 25.079964
+  },
+  {
+    "id": 63238,
+    "name": "Viherlaakson apteekki",
+    "address": "Kuusiniementie 2",
+    "city": "Espoo",
+    "lat": 60.22607,
+    "lon": 24.740524
+  },
+  {
+    "id": 63239,
+    "name": "Vuosaaren Apteekki",
+    "address": "Vuotie 45",
+    "city": "Helsinki",
+    "lat": 60.20738,
+    "lon": 25.145132
+  },
+  {
+    "id": 63255,
+    "name": "Apteekki CityCenter",
+    "address": "Kaivokatu 8",
+    "city": "Helsinki",
+    "lat": 60.16996,
+    "lon": 24.94142
+  },
+  {
+    "id": 63256,
+    "name": "Espoon IX Espoonlahden apteekki",
+    "address": "Espoonlahdenkatu 8",
+    "city": "Espoo",
+    "lat": 60.1496,
+    "lon": 24.655602
+  },
+  {
+    "id": 63257,
+    "name": "Helsingin 4. Erottajan apteekki",
+    "address": "Mannerheimintie 1",
+    "city": "Helsinki",
+    "lat": 60.168617,
+    "lon": 24.942135
+  },
+  {
+    "id": 63258,
+    "name": "Jakomäen apteekki",
+    "address": "Jakomäenkuja 2",
+    "city": "Helsinki",
+    "lat": 60.261597,
+    "lon": 25.076159
+  },
+  {
+    "id": 63259,
+    "name": "Katajanokan apteekki",
+    "address": "Kruunuvuorenkatu 1",
+    "city": "Helsinki",
+    "lat": 60.167686,
+    "lon": 24.962687
+  },
+  {
+    "id": 63260,
+    "name": "Kipparlahden apteekki",
+    "address": "Hitsaajankatu 13",
+    "city": "Helsinki",
+    "lat": 60.192734,
+    "lon": 25.030819
+  },
+  {
+    "id": 63261,
+    "name": "Helsingin Lauttiksen apteekki",
+    "address": "Lauttasaarentie 28",
+    "city": "Helsinki",
+    "lat": 60.159718,
+    "lon": 24.880228
+  },
+  {
+    "id": 63262,
+    "name": "Lauttasaaren Kirkkoapteekki",
+    "address": "Heikkiläntie 2",
+    "city": "Helsinki",
+    "lat": 60.15439,
+    "lon": 24.879545
+  },
+  {
+    "id": 63263,
+    "name": "Martinlaakson apteekki",
+    "address": "Kivivuorentie 4",
+    "city": "Vantaa",
+    "lat": 60.27846,
+    "lon": 24.853863
+  },
+  {
+    "id": 63264,
+    "name": "Masalan apteekki",
+    "address": "Tinankuja 2",
+    "city": "Kirkkonummi",
+    "lat": 60.158348,
+    "lon": 24.535849
+  },
+  {
+    "id": 63265,
+    "name": "Myyrmäen apteekki",
+    "address": "Jönsaksentie 6",
+    "city": "Vantaa",
+    "lat": 60.26181,
+    "lon": 24.855062
+  },
+  {
+    "id": 63266,
+    "name": "Pakilan Apteekki",
+    "address": "Pakilantie 56",
+    "city": "Helsinki",
+    "lat": 60.23821,
+    "lon": 24.927763
+  },
+  {
+    "id": 63267,
+    "name": "Savion sivuapteekki",
+    "address": "Koivikontie 12",
+    "city": "Kerava",
+    "lat": 60.380455,
+    "lon": 25.091846
+  },
+  {
+    "id": 63276,
+    "name": "Jorvin apteekki",
+    "address": "Karvasmäentie 6",
+    "city": "Espoo",
+    "lat": 60.222202,
+    "lon": 24.685375
+  },
+  {
+    "id": 63769,
+    "name": "Munkkiniemen Puisto apteekki",
+    "address": "Munkkiniemen puistotie 15",
+    "city": "Helsinki",
+    "lat": 60.197945,
+    "lon": 24.878937
+  },
+  {
+    "id": 63770,
+    "name": "Pasilan apteekki",
+    "address": "Veturitie 11 A, A-4072",
+    "city": "Helsinki",
+    "lat": 60.19883,
+    "lon": 24.93335
+  },
+  {
+    "id": 63786,
+    "name": "Kalasataman apteekki",
+    "address": "Hermannin rantatie 5",
+    "city": "Helsinki",
+    "lat": 60.187023,
+    "lon": 24.978533
+  },
+  {
+    "id": 63787,
+    "name": "Laajasalon Apteekki",
+    "address": "Yliskylän puistokatu 4",
+    "city": "Helsinki",
+    "lat": 60.17935,
+    "lon": 25.0516
+  },
+  {
+    "id": 63788,
+    "name": "Malmin apteekki",
+    "address": "Ylä-Malmin tori 3",
+    "city": "Helsinki",
+    "lat": 60.252457,
+    "lon": 25.009378
+  },
+  {
+    "id": 63789,
+    "name": "Sipoon 1. apteekki",
+    "address": "Iso Kylätie 20",
+    "city": "Sipoo",
+    "lat": 60.37736,
+    "lon": 25.268167
+  },
+  {
+    "id": 67843,
+    "name": "Kivistön apteekki",
+    "address": "Topaasikuja 8",
+    "city": "Vantaa",
+    "lat": 60.31402,
+    "lon": 24.847746
+  },
+  {
+    "id": 68416,
+    "name": "Klaukkalan Uusi Apteekki",
+    "address": "Lepsämäntie 2",
+    "city": "Nurmijärvi",
+    "lat": 60.381275,
+    "lon": 24.748287
+  },
+  {
+    "id": 68612,
+    "name": "Apteekki Koivuhaka",
+    "address": "Kuriiritie 23-25",
+    "city": "Vantaa",
+    "lat": 60.28902,
+    "lon": 24.999285
+  },
+  {
+    "id": 68910,
+    "name": "Korson Uusi apteekki",
+    "address": "Maakotkantie 19",
+    "city": "Vantaa",
+    "lat": 60.348656,
+    "lon": 25.075798
+  },
+  {
+    "id": 69012,
+    "name": "Pajamäen sivuapteekki",
+    "address": "Pajamäentie 10",
+    "city": "Helsinki",
+    "lat": 60.21834,
+    "lon": 24.85599
+  },
+  {
+    "id": 69013,
+    "name": "Helsingin 2. Ruoholahden Uusi Apteekki",
+    "address": "Itämerenkatu 21",
+    "city": "Helsinki",
+    "lat": 60.163536,
+    "lon": 24.909542
+  },
+  {
+    "id": 70391,
+    "name": "Mankkaan OmaApteekki",
+    "address": "Sinikalliontie 1",
+    "city": "Espoo",
+    "lat": 60.20499,
+    "lon": 24.767187
+  },
+  {
+    "id": 72040,
+    "name": "Kiltakallion Apteekki",
+    "address": "Siltakatu 11",
+    "city": "Espoo",
+    "lat": 60.2034,
+    "lon": 24.658747
+  },
+  {
+    "id": 72398,
+    "name": "Meilahden apteekki",
+    "address": "Haartmaninkatu 4",
+    "city": "Helsinki",
+    "lat": 60.189083,
+    "lon": 24.907015
+  },
+  {
+    "id": 72446,
+    "name": "Olarin Uusi apteekki",
+    "address": "Komeetankatu 2",
+    "city": "Espoo",
+    "lat": 60.166378,
+    "lon": 24.733955
+  },
+  {
+    "id": 73046,
+    "name": "Apteekki Niitty",
+    "address": "Merituulentie 36",
+    "city": "Espoo",
+    "lat": 60.16998,
+    "lon": 24.764048
+  },
+  {
+    "id": 73266,
+    "name": "Apteekki Lohi",
+    "address": "Suurlohjankatu 9-13",
+    "city": "Lohja",
+    "lat": 60.250668,
+    "lon": 24.06987
+  },
+  {
+    "id": 73267,
+    "name": "Hangon Apteekki",
+    "address": "Nycanderinkatu 18",
+    "city": "Hanko",
+    "lat": 59.824642,
+    "lon": 22.964703
+  },
+  {
+    "id": 73268,
+    "name": "Hyvinkään Ykkösapteekki",
+    "address": "Hämeenkatu 9",
+    "city": "Hyvinkää",
+    "lat": 60.632206,
+    "lon": 24.863537
+  },
+  {
+    "id": 73269,
+    "name": "Inkoon Apteekki",
+    "address": "Ola Westmanin puistotie 9",
+    "city": "Inkoo",
+    "lat": 60.045296,
+    "lon": 24.005695
+  },
+  {
+    "id": 73270,
+    "name": "Jampan sivuapteekki",
+    "address": "Wärtsilänkatu 70",
+    "city": "Järvenpää",
+    "lat": 60.492954,
+    "lon": 25.065596
+  },
+  {
+    "id": 73272,
+    "name": "Järvenpään 3. Lähiapteekki",
+    "address": "Pajalantie 19",
+    "city": "Järvenpää",
+    "lat": 60.479282,
+    "lon": 25.08468
+  },
+  {
+    "id": 73273,
+    "name": "Järvenpään Sonaatti apteekki",
+    "address": "Rantakatu 5",
+    "city": "Järvenpää",
+    "lat": 60.470585,
+    "lon": 25.081955
+  },
+  {
+    "id": 73274,
+    "name": "Karkkilan apteekki",
+    "address": "Mäntylänkatu 2",
+    "city": "Karkkila",
+    "lat": 60.53421,
+    "lon": 24.230291
+  },
+  {
+    "id": 73282,
+    "name": "Kirjavantolpan apteekki",
+    "address": "Uudenmaankatu 70",
+    "city": "Hyvinkää",
+    "lat": 60.61934,
+    "lon": 24.844318
+  },
+  {
+    "id": 73283,
+    "name": "Kirkkonummen 1. apteekki",
+    "address": "Saloviuksentie 3",
+    "city": "Kirkkonummi",
+    "lat": 60.121197,
+    "lon": 24.443087
+  },
+  {
+    "id": 73284,
+    "name": "Kirkkonummen Uusi apteekki",
+    "address": "Munkinmäentie 29",
+    "city": "Kirkkonummi",
+    "lat": 60.117138,
+    "lon": 24.44891
+  },
+  {
+    "id": 73285,
+    "name": "Lohjan 1. apteekki",
+    "address": "Laurinkatu 37-41",
+    "city": "Lohja",
+    "lat": 60.248375,
+    "lon": 24.062971
+  },
+  {
+    "id": 73286,
+    "name": "Lempolan apteekki",
+    "address": "Lehmijärventie 2",
+    "city": "Lohja",
+    "lat": 60.27291,
+    "lon": 24.123667
+  },
+  {
+    "id": 73287,
+    "name": "Siuntion Omena-apteekki",
+    "address": "Flemingintie 2",
+    "city": "Siuntio",
+    "lat": 60.138424,
+    "lon": 24.226164
+  },
+  {
+    "id": 73288,
+    "name": "Onni apteekki",
+    "address": "Ojamonharjuntie 61",
+    "city": "Lohja",
+    "lat": 60.227806,
+    "lon": 24.024565
+  },
+  {
+    "id": 73289,
+    "name": "Seitsemän Veljeksen apteekki",
+    "address": "Mahlamäentie 2",
+    "city": "Nurmijärvi",
+    "lat": 60.462605,
+    "lon": 24.81003
+  },
+  {
+    "id": 73290,
+    "name": "Vehkojan apteekki",
+    "address": "Uudenmaankatu 106",
+    "city": "Hyvinkää",
+    "lat": 60.608208,
+    "lon": 24.836418
+  },
+  {
+    "id": 73291,
+    "name": "Virkkalan Omena-apteekki",
+    "address": "Virkkalantie 8",
+    "city": "Lohja",
+    "lat": 60.18945,
+    "lon": 23.997599
+  },
+  {
+    "id": 73292,
+    "name": "Willan Kehrä apteekki",
+    "address": "Torikatu 9",
+    "city": "Hyvinkää",
+    "lat": 60.630093,
+    "lon": 24.86567
+  },
+  {
+    "id": 73293,
+    "name": "Karjaan apteekki",
+    "address": "Kauppiaankatu 9",
+    "city": "Raasepori",
+    "lat": 60.070717,
+    "lon": 23.65971
+  },
+  {
+    "id": 73294,
+    "name": "Karjalohjan sivuapteekki",
+    "address": "Keskustie 44",
+    "city": "Lohja",
+    "lat": 60.24309,
+    "lon": 23.725018
+  },
+  {
+    "id": 73297,
+    "name": "Nummelan Apteekki",
+    "address": "Tuusankaari 1",
+    "city": "Vihti",
+    "lat": 60.332623,
+    "lon": 24.330738
+  },
+  {
+    "id": 73298,
+    "name": "Nummelan Uusi apteekki",
+    "address": "Naaranpajuntie 3",
+    "city": "Vihti",
+    "lat": 60.332325,
+    "lon": 24.320904
+  },
+  {
+    "id": 73299,
+    "name": "Pohjan Apteekki",
+    "address": "Pohjantie 6",
+    "city": "Raasepori",
+    "lat": 60.09705,
+    "lon": 23.525915
+  },
+  {
+    "id": 73300,
+    "name": "Pusulan sivuapteekki",
+    "address": "Marttilantie 2",
+    "city": "Lohja",
+    "lat": 60.473392,
+    "lon": 23.98176
+  },
+  {
+    "id": 73301,
+    "name": "Sammatin sivuapteekki",
+    "address": "Lönnrotintie 14",
+    "city": "Lohja",
+    "lat": 60.31887,
+    "lon": 23.82211
+  },
+  {
+    "id": 73302,
+    "name": "Saukkolan apteekki",
+    "address": "Turuntie 2180",
+    "city": "Lohja",
+    "lat": 60.379734,
+    "lon": 23.962124
+  },
+  {
+    "id": 73303,
+    "name": "Tammisaaren 1. apteekki - Ekenäs 1. apotek",
+    "address": "Rautatienkatu 5",
+    "city": "Raasepori",
+    "lat": 59.97842,
+    "lon": 23.441113
+  },
+  {
+    "id": 73304,
+    "name": "Tammisaaren Uusi apteekki",
+    "address": "Asematie 6",
+    "city": "Raasepori",
+    "lat": 59.977062,
+    "lon": 23.4395
+  },
+  {
+    "id": 73305,
+    "name": "Tenholan sivuapteekki",
+    "address": "Pitäjäntie 23",
+    "city": "Raasepori",
+    "lat": 60.05791,
+    "lon": 23.303123
+  },
+  {
+    "id": 73306,
+    "name": "Tuusulan 2. Jokelan apteekki",
+    "address": "Keskustie 10",
+    "city": "Tuusula",
+    "lat": 60.55213,
+    "lon": 24.965872
+  },
+  {
+    "id": 73307,
+    "name": "Tuusulan 3. Kellokosken apteekki",
+    "address": "Vanha Valtatie 197",
+    "city": "Tuusula",
+    "lat": 60.53238,
+    "lon": 25.111145
+  },
+  {
+    "id": 73308,
+    "name": "Veikkolan apteekki",
+    "address": "Eerikinkartanontie 2",
+    "city": "Kirkkonummi",
+    "lat": 60.269875,
+    "lon": 24.442286
+  },
+  {
+    "id": 74846,
+    "name": "Kaartin apteekki",
+    "address": "Pohjoinen Makasiinikatu 9",
+    "city": "Helsinki",
+    "lat": 60.165924,
+    "lon": 24.948719
+  },
+  {
+    "id": 75208,
+    "name": "Apteekki Kompassi",
+    "address": "Tyynylaavantie 5",
+    "city": "Helsinki",
+    "lat": 60.20738,
+    "lon": 25.145132
+  },
+  {
+    "id": 75351,
+    "name": "Hakaniementorin apteekki",
+    "address": "Siltasaarenkatu 16",
+    "city": "Helsinki",
+    "lat": 60.179398,
+    "lon": 24.949303
+  },
+  {
+    "id": 75932,
+    "name": "Tapaninvainion apteekki",
+    "address": "Kirkonkyläntie 34",
+    "city": "Helsinki",
+    "lat": 60.256283,
+    "lon": 24.998663
+  },
+  {
+    "id": 76026,
+    "name": "Asema apteekki Vantaa",
+    "address": "Asematie 4-10",
+    "city": "Vantaa",
+    "lat": 60.29223,
+    "lon": 25.041573
+  },
+  {
+    "id": 76049,
+    "name": "Haukilahden sivuapteekki",
+    "address": "Ukkohauentie 11-13",
+    "city": "Espoo",
+    "lat": 60.162983,
+    "lon": 24.775284
+  },
+  {
+    "id": 76050,
+    "name": "Helsingin XXXIV Apteekki Medena",
+    "address": "Itäkatu 1-7",
+    "city": "Helsinki",
+    "lat": 60.212627,
+    "lon": 25.0854
+  },
+  {
+    "id": 76051,
+    "name": "Hietalahden apteekki",
+    "address": "Hietalahdenranta 5-7",
+    "city": "Helsinki",
+    "lat": 60.160683,
+    "lon": 24.930447
+  },
+  {
+    "id": 76053,
+    "name": "Sanitum Apteekki Sello",
+    "address": "Leppävaarankatu 3-9",
+    "city": "Espoo",
+    "lat": 60.21814,
+    "lon": 24.812819
+  },
+  {
+    "id": 76054,
+    "name": "Sellon Apteekki - Sello Apotek",
+    "address": "Leppävaarankatu 3-9",
+    "city": "Espoo",
+    "lat": 60.21814,
+    "lon": 24.812819
+  },
+  {
+    "id": 76055,
+    "name": "Tammiston Uusi Apteekki",
+    "address": "Säätökuja 2B",
+    "city": "Vantaa",
+    "lat": 60.273758,
+    "lon": 24.969511
+  },
+  {
+    "id": 76057,
+    "name": "Rajamäen apteekki",
+    "address": "Kiljavantie 5. Lähteen kauppakes",
+    "city": "Nurmijärvi",
+    "lat": 60.527946,
+    "lon": 24.748241
+  },
+  {
+    "id": 76130,
+    "name": "Kaartin Apteekki",
+    "address": "Pohjoinen Makasiinikatu 9",
+    "city": "Helsinki",
+    "lat": 60.165703,
+    "lon": 24.948788
+  },
+  {
+    "id": 81089,
+    "name": "Atlas Apteekki",
+    "address": "Välimerenkatu 8",
+    "city": "Helsinki",
+    "lat": 60.159603,
+    "lon": 24.918386
+  },
+  {
+    "id": 81091,
+    "name": "Koivukylän apteekki",
+    "address": "Ojalehdonkuja 1",
+    "city": "Vantaa",
+    "lat": 60.324368,
+    "lon": 25.057632
+  },
+  {
+    "id": 81092,
+    "name": "Lentoaseman sivuapteekki",
+    "address": "Lentoasemantie 1",
+    "city": "Vantaa",
+    "lat": 60.31641,
+    "lon": 24.962318
+  },
+  {
+    "id": 81093,
+    "name": "Malminkartanon sivuapteekki",
+    "address": "Luutnantintie 5",
+    "city": "Helsinki",
+    "lat": 60.248035,
+    "lon": 24.863228
+  },
+  {
+    "id": 81094,
+    "name": "Pohjois-Haagan apteekki",
+    "address": "Aino Acktén tie 8",
+    "city": "Helsinki",
+    "lat": 60.225857,
+    "lon": 24.89445
+  }
+]

@@ -1,0 +1,66 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <meta name="theme-color" content="#103f33" />
+    <title>Lähi · Pharmacy finder</title>
+    <link rel="icon" href="icon.svg" />
+    <link rel="stylesheet" href="style.css" />
+    <script type="module" src="app.js"></script>
+  </head>
+  <body>
+    <header>
+      <div class="brand"><span class="cross" aria-hidden="true"></span>Lähi</div>
+      <span class="region">Helsinki region, FI</span>
+    </header>
+    <main>
+      <section class="intro" aria-labelledby="heading">
+        <div>
+          <p class="eyebrow">Pharmacy finder</p>
+          <h1 id="heading">Find a pharmacy<br />near you.</h1>
+          <p class="lede">Compare pharmacies by distance in the Helsinki region.</p>
+        </div>
+        <div class="controls">
+          <button id="locate">Use my location</button>
+          <label for="origin">Or choose a starting point</label
+          ><select id="origin">
+            <option value="helsinki">Helsinki Central Station</option>
+            <option value="espoo">Espoo Centre Station</option>
+            <option value="vantaa">Tikkurila Station</option>
+          </select>
+          <p class="note">Location is used only on this device.</p>
+        </div>
+      </section>
+      <p id="status" role="status"></p>
+      <section id="results" aria-labelledby="results-title" hidden>
+        <div class="results-heading">
+          <div>
+            <p class="eyebrow">Search results</p>
+            <h2 id="results-title"></h2>
+          </div>
+          <span class="caption">Straight-line distances</span>
+        </div>
+        <div class="grid">
+          <div id="list"></div>
+          <figure>
+            <figcaption>Nearby at a glance</figcaption>
+            <div id="radar" aria-hidden="true">
+              <div class="ring inner"></div>
+              <div class="ring outer"></div>
+              <span class="north">N</span><span class="center"></span>
+            </div>
+            <p id="scale"></p>
+          </figure>
+        </div>
+      </section>
+    </main>
+    <footer>
+      <span>Lähi · Pharmacy finder</span
+      ><span
+        >Directory · <a href="https://palvelukartta.hel.fi/en/">Helsinki Service Map</a> ·
+        <a href="https://creativecommons.org/licenses/by/4.0/">CC BY 4.0</a></span
+      >
+    </footer>
+  </body>
+</html>
